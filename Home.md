@@ -2,7 +2,18 @@ Welcome to the DnD wiki!
 
 ## Software that we use
 
+[Visual Studio 2017](https://www.visualstudio.com/downloads/): I've already forgotten the packages that we downloaded, so either download all (if you have the room) or make sure you have:
+* Azure
+* ASP.NET
+* C#
+* JavaScript
+* Node.js
+* Python
+* SQL
 
+... and probably more (list will expand as we remember).
+
+[GitHub](https://github.com/Jallen1906/DnD/): Pretty self-explanatory.
 
 ## Useful links:
 
