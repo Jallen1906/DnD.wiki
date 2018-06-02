@@ -15,6 +15,8 @@ Welcome to the DnD wiki!
 
 [GitHub](https://github.com/Jallen1906/DnD/): Pretty self-explanatory.
 
+[Fiddler](https://www.telerik.com/fiddler): For use developing, debugging and integrating the Web API
+
 ## Useful links:
 
 [C# for C++ Devs](http://media.wiley.com/assets/264/22/0764557599_bonus_AppD.pdf)
