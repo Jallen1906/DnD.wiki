@@ -26,3 +26,5 @@ Welcome to the DnD wiki!
 [Closing GitHub Issues with a keyword](https://help.github.com/articles/closing-issues-using-keywords/)
 
 [GitHub Tutorial](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+
+[HTTP Verbs in ASP.Net](https://www.c-sharpcorner.com/article/http-get-put-post-and-delete-verbs-in-asp-net-web-api/)
